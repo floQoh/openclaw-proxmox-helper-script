@@ -160,7 +160,7 @@ pct exec "${CTID}" -- bash -lc "
 
 cat <<EOF
 
-If you are happy with that helper skrikt: 
+If you are happy with that helper skript: 
 byemeacoffe: https://www.buymeacoffee.com/flo0oh
 
 Wichtige Befehle:
